@@ -1,0 +1,215 @@
+body {
+    background-color: white;
+    color: black;
+}
+
+.navbar {
+    background-color: #FFCCCC;
+    display: flex;
+    flex-direction: row;
+    gap: 200px;
+    padding-left: 100px;
+}
+#deslist{
+  display: none;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: rgb(225, 220, 230);
+    margin-left: 150px;
+    margin-top:50px;
+    border: 1px solid brown;
+    width: 200px;
+    padding: 5px;
+    position:absolute;
+    z-index:10;                                     
+}
+
+#link {
+    border: 1px solid black;
+    border-radius: 20px;
+    height: 30px;
+    width: 100px;
+    background-color: white;
+    color: brown;
+}
+
+#click {
+    border: 1px solid black;
+    border-radius: 20px;
+    height: 30px;
+    width: 100px;
+    background-color: white;
+    color: brown;
+}
+
+.ref {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.image p {
+    margin-top: -20px;
+    color: brown;
+}
+
+.ref a {
+    text-decoration: none;
+    color: brown;
+    font-size: 20px;
+}
+
+#searchcontent {
+    display: none;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: rgb(225, 220, 230);
+    margin-left: 850px;
+    border: 1px solid brown;
+    width: 200px;
+    padding: 5px;
+    position:absolute;
+    z-index:10;
+}
+
+#searchcontent p {
+    width: 80px;
+    height: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#searchcontent a {
+    text-decoration: none;
+}
+#login{
+    margin-left:400px;
+    display:none;
+    border:1px solid black;
+    width:300px;
+    padding:10px;
+    margin-top:20px;
+    background-color: white;
+    position:absolute;
+    z-index:10;
+}
+@media(max-width:767px){
+    .navbar{
+        gap:20px;
+        padding-left:20px;
+    }
+    .ref a{
+        font-size:15px;
+    }
+    .ref{
+        gap:50px;
+    }
+    #searchcontent{
+        margin-left:350px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px){
+    .navbar{
+        gap:100px;
+        padding-left:20px;
+    }
+    .ref a{
+        font: size 20px;
+    }
+    .ref{
+        gap:50px;
+    }
+    #searchcontent{
+        margin-left:350px;
+    }
+}
+/*main page*/
+.heading{
+    text-align:center;
+}
+.main{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+    margin:50px;
+}
+.left h1{
+    color:brown;
+}
+.left{
+    text-align: justify;
+}
+@media(max-width:767px){
+    .main{
+        display:flex;
+        flex-direction:column;
+        gap:30px;
+        margin-left:100px;
+    }
+    
+}
+.para p{
+    text-align:center;
+    margin-left:200px;
+    margin-right:200px;
+}
+.box{
+    display:flex;
+    flex-direction: row;
+    gap:100px;
+    margin-left:200px;
+}
+@media(max-width:767px){
+    .para p{
+        margin-left:50px;
+        margin-right:50px;
+    }
+    .box{
+        display:flex;
+    flex-direction:column;
+        margin-left:50px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+ .box{
+        display:flex;
+    flex-direction:row;
+        margin-left:50px;
+        gap:50px;
+    }   
+}
+/*last page*/
+.last{
+    border:none;
+    box-shadow:0px 5px 0px rgb(243, 164, 243);
+    background-color: #FFCCCC;
+    margin-top:50px;
+    color:brown;
+
+}
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+    padding:50px;
+}
+.las{
+    text-align:center;
+    color:brown;
+}
+.lasttext{
+    display:flex;
+    flex-direction:column;
+}
+.lasttext a{
+    text-decoration: none;
+    color:brown;
+}
+.bro{
+    color:brown;
+}
+footer{
+    text-align:center;
+    margin-top:20px;
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width ,initial-scale=1.0">
+    <title>About page</title>
+    <link rel="stylesheet" href="css/about.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <Section class="navbar">
+        <div class="image">
+            <img src="images/logo.png">
+            <p>The Dessert house</p>
+        </div>
+        <div class="ref">
+            <a href="">About us</a>
+            <a href="#" id="dessertlist">Dessert</a>
+            <div id="deslist">
+                <a href="alldessert.html">All-dessert</a><br>
+                <a href="pastries.html">Pastry</a><br>
+                <a href="brownie.html">Brownie</a><br>
+                <a href="tart.html">Tart</a><br>
+                <a href="teacake.html">Tea cake</a><br>
+                <a href="cupcake.html">Cup cake</a><br>
+                <a href="jarcake.html">Jar cake</a><br>
+                <a href="combo.html">Combos</a>
+            </div>
+            <a href="contact.html">Contact</a>
+            <button id="link">search<img src="images/search.PNG"></button>
+            <button id="click">Login/sign up</button>
+        </div>
+    </Section>
+    <div id="searchcontent">
+        <a href="brownie.html">
+            <p>Brownie</p>
+        </a>
+        <a href="pastries.html">
+            <p>Pastry</p>
+        </a>
+        <a href="cupcake.html">
+            <p>Cup cake</p>
+        </a>
+        <a href="tart.html">
+            <p>Tart</p>
+        </a>
+        <a href="teacake.html">
+            <p>Tea cake</p>
+        </a>
+        <a href="jarcake.html">
+            <p>Jar cake</p>
+        </a>
+    </div>
+    <div id="login">
+        <h1>Login/Signup</h1>
+        <button>Enter E-mail id</button>
+        <p id="mobile">With mobile</p>
+        <button class="pink">Get OTP</button>
+        <p>By continuing i agree to the dessert house terme and conditions and private policy.</p>
+    </div>
+    <script>
+         let navclick=document.getElementById("dessertlist");
+        let listdata=document.getElementById("deslist");
+        navclick.addEventListener("click",()=>{
+            if(listdata.style.display ===  "grid"){
+                listdata.style.display = "none";
+            }else{
+              listdata.style.display="grid";  
+            }
+        });
+        let mob = document.getElementById("mobile");
+        mob.addEventListener("click", () => {
+            if (mob.innerText === "With mobile") {
+                mob.innerText = "With mail id";
+            } else {
+                mob.innerText = "With mobile";
+            }
+        });
+        let sclick = document.getElementById("link");
+        let content = document.getElementById("searchcontent")
+        sclick.addEventListener("click", () => {
+            if (content.style.display === "grid") {
+                content.style.display = "none";
+            } else {
+                content.style.display = "grid";
+            }
+        });
+        let log = document.getElementById("click");
+        let logbox = document.getElementById("login");
+        log.addEventListener("click", () => {
+            if (logbox.style.display === "block") {
+                logbox.style.display = "none";
+            }
+            else {
+                logbox.style.display = "block";
+            }
+        });
+    </script>
+    <!--main page-->
+    <h1 class="heading"><span style="color:brown">About us</span></h1>
+    <h2 class="heading"><span style="color:brown">Food of the gods!,,freshly baked!.</span></h2>
+    <p class="heading"><span style="color:black">Since 2024,we've been serving our guests the best quality
+            treats,<br>trditionally made and presented with care.</span></p>
+    <section class="main">
+        <div class="left">
+            <h1>Authentic recipes</h1>
+            <p>Our products are based on traditional home style receipes using fresh ingredients.</p>
+            <br><br>
+            <h1>Baked with love</h1>
+            <p>Our passion for baking is poured into every recipe ,seving smiles on a plate everyday.</p>
+        </div>
+        <div class="center">
+            <img src="images/centerimg.PNG">
+        </div>
+        <div class="left">
+            <h1>Commited to quality</h1>
+            <p>Our products are based on traditional home style receipes using fresh ingredients.</p>
+            <br><br>
+            <h1>Honestly priced</h1>
+            <p>Our passion for baking is poured into every recipe ,seving smiles on a plate everyday.</p>
+        </div>
+    </section>
+    <section class="para">
+        <p>"The dessert house" would be a dedicated establishment for sweet foods and and indulgent range of offerimngs that include brownies cakes,dessert,chocolates,breads and savouries.</p>
+        <p>From our humble beginning in the 2024,when the first dessert house pastry store openedits door at the place of karaikudi,Tamilnadu,India.We've grown to become a pan india chain of pasteries.with store in over 10+ cities.</p>
+        <p>Our mission is to spread happinessby serving smiles in a plate.as this journey continuesas we open the dessert shop acroos the country.</p>
+    </section>
+    <section class="box">
+        <img src="images/about1.PNG">
+        <img src="images/about 2.PNG">
+        <img src="images/about 3.PNG">
+    </section>
+    <!--last page-->
+    <section class="last">
+        <h1 class="las"><u>Quicklinks</u></h1>
+        <section class="lastpage">
+            <div class="lastimage">
+                <img src="images/logo.png">
+                <p>The Dessert house</p>
+            </div>
+            <div class="lasttext">
+                <a href="">About us</a>
+                <a href="">Desserts</a>
+                <a href="">Contact</a>
+                <a href="">Blog</a>
+            </div><hr class="bro">
+            <div class="lasttext">
+                <a href="">FAQ</a>
+                <a href="">Privacy policy</a>
+                <a href="">Terms and Condition</a>
+                <a href="">Refund policy</a>
+            </div><hr class="bro">
+            <div class="lastcontent">
+                <p>+91 98675 43521</p>
+                <p>contact@desserthouse.in</p>
+                <img src="images/contact.PNG">
+            </div>
+        </section>
+    </section>
+    <footer>2024@thedesserthouse.in</footer>

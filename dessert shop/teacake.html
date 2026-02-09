@@ -1,0 +1,190 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width ,initial-scale=1.0">
+    <title>Teacake page</title>
+    <link rel="stylesheet" href="css/pastries.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <Section class="navbar">
+        <div class="image">
+            <img src="images/logo.png">
+            <p>The Dessert house</p>
+        </div>
+        <div class="ref">
+            <a href="about.html">About us</a>
+            <a href="#" id="dessertlist">Dessert</a>
+            <div id="deslist">
+                <a href="alldessert.html">All-dessert</a><br>
+                <a href="pastries.html">Pastry</a><br>
+                <a href="brownie.html">Brownie</a><br>
+                <a href="tart.html">Tart</a><br>
+                <a href="teacake.html">Tea cake</a><br>
+                <a href="cupcake.html">Cup cake</a><br>
+                <a href="jarcake.html">Jar cake</a><br>
+                <a href="combo.html">Combos</a>
+            </div>
+            <a href="contact.html">Contact</a>
+            <button id="link">search<img src="images/search.PNG"></button>
+            <button id="click">Login/sign up</button>
+        </div>
+    </Section>
+    <div id="searchcontent">
+        <a href="brownie.html">
+            <p>Brownie</p>
+        </a>
+        <a href="pastries.html">
+            <p>Pastry</p>
+        </a>
+        <a href="cupcake.html">
+            <p>Cup cake</p>
+        </a>
+        <a href="tart.html">
+            <p>Tart</p>
+        </a>
+        <a href="teacake.html">
+            <p>Tea cake</p>
+        </a>
+        <a href="jarcake.html">
+            <p>Jar cake</p>
+        </a>
+    </div>
+    <div id="login">
+        <h1>Login/Signup</h1>
+        <button>Enter E-mail id</button>
+        <p id="mobile">With mobile</p>
+        <button class="pink">Get OTP</button>
+        <p>By continuing i agree to the dessert house terme and conditions and private policy.</p>
+    </div>
+    <script>
+        let navclick = document.getElementById("dessertlist");
+        let listdata = document.getElementById("deslist");
+        navclick.addEventListener("click", () => {
+            if (listdata.style.display === "grid") {
+                listdata.style.display = "none";
+            } else {
+                listdata.style.display = "grid";
+            }
+        });
+        let mob = document.getElementById("mobile");
+        mob.addEventListener("click", () => {
+            if (mob.innerText === "With mobile") {
+                mob.innerText = "With mail id";
+            } else {
+                mob.innerText = "With mobile";
+            }
+        });
+        let sclick = document.getElementById("link");
+        let content = document.getElementById("searchcontent")
+        sclick.addEventListener("click", () => {
+            if (content.style.display === "grid") {
+                content.style.display = "none";
+            } else {
+                content.style.display = "grid";
+            }
+        });
+        let log = document.getElementById("click");
+        let logbox = document.getElementById("login");
+        log.addEventListener("click", () => {
+            if (logbox.style.display === "block") {
+                logbox.style.display = "none";
+            }
+            else {
+                logbox.style.display = "block";
+            }
+        });
+    </script>
+    <h1 class="heading">
+        Tea cakes
+    </h1>
+     <!--list page-->
+    <section class="listbox">
+        <div class="box">
+            <img src="images/loaf1.png">
+            <img src="images/loaf2.png">
+            <div class="boxx">
+                <p><span style="color:brown">Dense loaf tea cake</span></p>
+                <p>Rs 249</p>
+                <button>Order online</button>
+            </div>
+        </div>
+         <div class="box">
+            <img src="images/merble1.png">
+            <img src="images/marble2.png">
+            <div class="boxx">
+                <p><span style="color:brown">Marble tea cake</span></p>
+                <p>Rs 299</p>
+                <button>Order online</button>
+            </div>
+        </div>
+         <div class="box">
+            <img src="images/multi1.png">
+            <img src="images/multi2.png">
+            <div class="boxx">
+                <p><span style="color:brown">Multi-grain tea cake</span></p>
+                <p>Rs 239</p>
+                <button>Order online</button>
+            </div>
+        </div>
+         
+        
+        <div class="box">
+            <img src="images/loaf1.png">
+            <img src="images/loaf2.png">
+            <div class="boxx">
+                <p><span style="color:brown">Dense loaf tea cake</span></p>
+                <p>Rs 249</p>
+                <button>Order online</button>
+            </div>
+        </div>
+         <div class="box">
+            <img src="images/merble1.png">
+            <img src="images/marble2.png">
+            <div class="boxx">
+                <p><span style="color:brown">Marble tea cake</span></p>
+                <p>Rs 299</p>
+                <button>Order online</button>
+            </div>
+        </div>
+         <div class="box">
+            <img src="images/multi1.png">
+            <img src="images/multi2.png">
+            <div class="boxx">
+                <p><span style="color:brown">Multi-grain tea cake</span></p>
+                <p>Rs 239</p>
+                <button>Order online</button>
+            </div>
+        </div>
+        </section>
+    <!--last page-->
+        <section class="last">
+        <h1 class="las"><u>Quicklinks</u></h1>
+        <section class="lastpage">
+            <div class="lastimage">
+                <img src="images/logo.png">
+                <p>The Dessert house</p>
+            </div>
+            <div class="lasttext">
+                <a href="about.html">About us</a>
+                <a href="">Desserts</a>
+                <a href="">Contact</a>
+                <a href="">Blog</a>
+            </div><hr class="bro">
+            <div class="lasttext">
+                <a href="">FAQ</a>
+                <a href="">Privacy policy</a>
+                <a href="">Terms and Condition</a>
+                <a href="">Refund policy</a>
+            </div><hr class="bro">
+            <div class="lastcontent">
+                <p>+91 98675 43521</p>
+                <p>contact@desserthouse.in</p>
+                <img src="images/contact.PNG">
+            </div>
+        </section>
+    </section>
+    <footer>2024@thedesserthouse.in</footer>

@@ -1,0 +1,210 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width ,initial-scale=1.0">
+    <title>Home page</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <Section class="navbar">
+        <div class="image">
+            <img src="images/logo.png">
+            <p>The Dessert house</p>
+        </div>
+        <div class="ref">
+            <a href="about.html">About us</a>
+            <a href="#" id="dessertlist">Dessert</a>
+            <div id="deslist">
+                <a href="alldessert.html">All-dessert</a><br>
+                <a href="pastries.html">Pastry</a><br>
+                <a href="brownie.html">Brownie</a><br>
+                <a href="tart.html">Tart</a><br>
+                <a href="teacake.html">Tea cake</a><br>
+                <a href="cupcake.html">Cup cake</a><br>
+                <a href="jarcake.html">Jar cake</a><br>
+                <a href="combo.html">Combos</a>
+            </div>
+            <a href="contact.html">Contact</a>
+            <button id="link">search<img src="images/search.PNG"></button>
+            <button id="click">Login/sign up</button>
+        </div>
+    </Section>
+    <div id="searchcontent">
+        <a href="brownie.html">
+            <p>Brownie</p>
+        </a>
+        <a href="pastries.html">
+            <p>Pastry</p>
+        </a>
+        <a href="cupcake.html">
+            <p>Cup cake</p>
+        </a>
+        <a href="tart.html">
+            <p>Tart</p>
+        </a>
+        <a href="teacake.html">
+            <p>Tea cake</p>
+        </a>
+        <a href="jarcake.html">
+            <p>Jar cake</p>
+        </a>
+    </div>
+    <div id="login">
+        <h1>Login/Signup</h1>
+        <button>Enter E-mail id</button>
+        <p id="mobile">With mobile</p>
+        <button class="pink">Get OTP</button>
+        <p>By continuing i agree to the dessert house terme and conditions and private policy.</p>
+    </div>
+    <script>
+        let navclick=document.getElementById("dessertlist");
+        let listdata=document.getElementById("deslist");
+        navclick.addEventListener("click",()=>{
+            if(listdata.style.display ===  "grid"){
+                listdata.style.display = "none";
+            }else{
+              listdata.style.display="grid";  
+            }
+        });
+        let mob = document.getElementById("mobile");
+        mob.addEventListener("click", () => {
+            if (mob.innerText === "With mobile") {
+                mob.innerText = "With mail id";
+            } else {
+                mob.innerText = "With mobile";
+            }
+        });
+        let sclick = document.getElementById("link");
+        let content = document.getElementById("searchcontent")
+        sclick.addEventListener("click", () => {
+            if (content.style.display === "grid") {
+                content.style.display = "none";
+            } else {
+                content.style.display = "grid";
+            }
+        });
+        let log = document.getElementById("click");
+        let logbox = document.getElementById("login");
+        log.addEventListener("click", () => {
+            if (logbox.style.display === "block") {
+                logbox.style.display = "none";
+            }
+            else {
+                logbox.style.display = "block";
+            }
+        });
+    </script>
+    <!--animation images-->
+    <section class="animation">
+        <img src="images/ani1.png">
+        <img src="images/ani2.png">
+        <img src="images/ani3.png">
+    </section>
+    <!--our product-->
+    <h1 class="heading">Our product</h1>
+    <section class="product">
+        <div class="pro">
+            <img src="images/pro1.png" width="200">
+            <p><b>Pastries</b></p>
+        </div>
+        <div class="pro">
+            <img src="images/pro2.png" width="200">
+            <p><b>Brownies</b></p>
+        </div>
+        <div class="pro">
+            <img src="images/pro3.png" width="200">
+            <p><b>Jar cakes</b></p>
+        </div>
+        <div class="pro">
+            <img src="images/pro4.png" width="200">
+            <p><b>Tea Cakes</b></p>
+        </div>
+        <div class="pro">
+            <img src="images/pro5.png" width="200">
+            <p><b>Tarts</b></p>
+        </div>
+        <div class="pro">
+            <img src="images/pro6.png" width="200">
+            <p><b>Cup cakes</b></p>
+        </div>
+    </section>
+    <!--testimonials-->
+    <h1 class="head">Our Testimonials</h1>
+    <section class="testimonial">
+        <div class="para">
+            <p>I love all the dessert house product but the chocolate overloaded Brownie
+                has been my all time favourite and truely juatifies its name with its rich chocolate gayneous.
+                The dessert house is truely one of our favourite places.
+            </p>
+            <h2>Meenakshi varma,Pudukottai.</h2>
+        </div>
+        <div class="para">
+            <p>I love all the dessert house product but the chocolate overloaded Brownie
+                has been my all time favourite and truely juatifies its name with its rich chocolate gayneous.
+                The dessert house is truely one of our favourite places.
+            </p>
+            <h2>Anmol gobha,Chennai.</h2>
+        </div>
+        <div class="para">
+            <p>I love all the dessert house product but the chocolate overloaded Brownie
+                has been my all time favourite and truely juatifies its name with its rich chocolate gayneous.
+                The dessert house is truely one of our favourite places.
+            </p>
+            <h2>Sauran Mehra,Madurai.</h2>
+        </div>
+    </section>
+    <!--best seller combos-->
+    <h1 class="head">Best Seller combos</h1>
+    <section class="product">
+        <div class="pro">
+            <img src="images/six1.png" width="200">
+            <p><b>Set of six asseretd Brownies</b></p>
+        </div>
+        <div class="pro">
+            <img src="images/six2.png" width="200">
+            <p><b>Set of six asserted pasteries</b></p>
+        </div>
+        <div class="pro">
+            <img src="images/six3.png" width="200">
+            <p><b>Set of six asserted Jar cakes</b></p>
+        </div>
+    </section>
+    <!--last page-->
+    <section class="last">
+        <h1 class="las"><u>Quicklinks</u></h1>
+        <section class="lastpage">
+            <div class="lastimage">
+                <img src="images/logo.png">
+                <p>The Dessert house</p>
+            </div>
+            <div class="lasttext">
+                <a href="about.html">About us</a>
+                <a href="">Desserts</a>
+                <a href="">Contact</a>
+                <a href="">Blog</a>
+            </div><hr class="bro">
+            <div class="lasttext">
+                <a href="">FAQ</a>
+                <a href="">Privacy policy</a>
+                <a href="">Terms and Condition</a>
+                <a href="">Refund policy</a>
+            </div><hr class="bro">
+            <div class="lastcontent">
+                <p>+91 98675 43521</p>
+                <p>contact@desserthouse.in</p>
+                <img src="images/contact.PNG">
+            </div>
+        </section>
+    </section>
+    <footer>2024@thedesserthouse.in</footer>
+    <!--final uimage page-->
+<section class="final">
+    <img src="images/finalimg.PNG">
+</section>
+</body>
+
+</html>
